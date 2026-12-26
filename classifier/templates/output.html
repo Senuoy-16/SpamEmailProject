@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+{% load static %}
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <link rel="stylesheet" href="{% static 'Css/bootstrap.min.css' %}">
+    <link rel="stylesheet" href="{% static 'Css/Style.css' %}">
+    <link rel="stylesheet" href="{% static 'Css/radio.css' %}">
+    <title>Answer</title>
+</head>
+
+<body>
+    <!-- Main Section Start -->
+    <section class="AnswerSection">
+        <h3>Your Email:</h3>
+        <p class="answer_email">{{ email }}</p>
+        <p class="answer">
+            {% if result == "Ham" %} Not Spam {% else %} Spam {% endif %}
+        </p>
+        <a href="{% url 'home' %}" class="backbtn">Back</a>
+    </section>
+    <!-- Main Section End -->
+    <script src="./Js/JQuery.js"></script>
+    <script src="./Js/Bootstrap.min.js"></script>
+    <script src="./Js/Main.js"></script>
+</body>
+
+</html>
